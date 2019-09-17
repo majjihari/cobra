@@ -37,3 +37,5 @@ cobra.test
 
 .idea/
 *.iml
+config.bat
+node_modules
